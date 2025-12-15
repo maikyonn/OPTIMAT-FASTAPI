@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optimat-fastapi"
+version = "0.1.0"
+description = "Unified FastAPI backend for OPTIMAT"
+authors = [{ name = "OPTIMAT" }]
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
+    "asyncpg>=0.29.0",
+    "httpx>=0.26.0",
+    "pydantic-settings>=2.2.1",
+]
+
+[tool.black]
+line-length = 100
+
+[tool.isort]
+profile = "black"
